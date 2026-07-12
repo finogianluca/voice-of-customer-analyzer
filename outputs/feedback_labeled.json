@@ -1,0 +1,902 @@
+[
+  {
+    "id": 1,
+    "source": "Google Review",
+    "date": "2026-06",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "The bread is good but I can't give an opinion on the brioche",
+    "analysis": {
+      "category": "General Pain Point",
+      "severity": "Low",
+      "roadmap_relevance": "Low",
+      "core_issue": "Customers are confused about how to rate different items, which could lead to frustration if they feel their feedback is not valued.",
+      "pm_action": "Improve the user interface for rating food items and provide clearer instructions on what ratings mean."
+    }
+  },
+  {
+    "id": 2,
+    "source": "Google Review",
+    "date": "2026-05",
+    "product_area": "Traditional Recipes & Authenticity",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "a bakery that is much more than a simple bakery: it's a small temple of flavor and tradition. Here, bread comes to life in a wood-fired oven, with a crispy, golden crust that encases a soft, fragrant, and surprisingly long-lasting crumb, evoking the authentic flavor of times gone by.",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The bakery excels in delivering a traditional and high-quality baking experience with its wood-fired oven technique, which resonates deeply with customers' nostalgia for authentic flavors.",
+      "pm_action": "Investigate how to replicate or enhance similar techniques in other product offerings that could also evoke nostalgic memories of classic flavors and techniques."
+    }
+  },
+  {
+    "id": 3,
+    "source": "Google Review",
+    "date": "2026-04",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Repeat Customer",
+    "feedback_text": "For several years I have been going there specifically to buy this excellent bread, unique, just the right amount of softness and very tasty, different from the others, even the morning after defrosting it does not lose its fragrance, compliments to the baker!!!",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The feedback highlights a unique and high-quality bread that customers value, emphasizing both taste and texture.",
+      "pm_action": "Continue to support and promote the successful bread product line. Consider showcasing customer testimonials and reviews more prominently to reinforce its reputation."
+    }
+  },
+  {
+    "id": 4,
+    "source": "Google Review",
+    "date": "2026-03",
+    "product_area": "Traditional Recipes & Authenticity",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "Nowhere else have I found such authentic wood-fired bread. But come early, because it's reserved for early risers...",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "Marketing and availability of a unique product offering authentic wood-fired bread.",
+      "pm_action": "Investigate and optimize marketing strategies to better highlight the uniqueness of the wood-fired bread, including targeting early risers who value artisanal products. Consider expanding the hours or availability to accommodate more customers."
+    }
+  },
+  {
+    "id": 5,
+    "source": "Google Review",
+    "date": "2026-02",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "The best bread I've ever eaten!",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "Product does not offer food items, focusing on non-edible products instead.",
+      "pm_action": "Continue to enhance and expand the product offerings beyond non-edible items."
+    }
+  },
+  {
+    "id": 6,
+    "source": "Google Review",
+    "date": "2026-01",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Local Resident",
+    "feedback_text": "Naturally leavened bread with sourdough starter. Excellent bread! Also \"barbariÃ¡\" on Saturdays.",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "Customer appreciation for the product and service quality, particularly the bread and a specific Saturday offering.",
+      "pm_action": "Focus on enhancing the current offerings, considering additional menu items or unique Saturdays events based on customer feedback."
+    }
+  },
+  {
+    "id": 7,
+    "source": "Google Review",
+    "date": "2025-12",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "I love bread!",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The product does not align with the customer's needs related to bread.",
+      "pm_action": "Focus on understanding and enhancing the features that customers enjoy, such as those related to baking or ingredients associated with bread."
+    }
+  },
+  {
+    "id": 8,
+    "source": "Google Review",
+    "date": "2025-11",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Local Resident",
+    "feedback_text": "At Marinella's, excellent bread and biscuits cooked in a wood-fired oven",
+    "analysis": {
+      "category": "General Pain Point",
+      "severity": "Low",
+      "roadmap_relevance": "Low",
+      "core_issue": "Customers are not finding the bakery through relevant search channels.",
+      "pm_action": "Investigate and optimize SEO to improve visibility in local search results for the bakery."
+    }
+  },
+  {
+    "id": 9,
+    "source": "Google Review",
+    "date": "2025-10",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "The best wood-fired bread that lasts a week!!! Coming from Turin, it's a must-stop!",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The product meets or exceeds customer expectations in terms of the quality and longevity of their wood-fired bread.",
+      "pm_action": "Continue to maintain and enhance the existing features that ensure high-quality bread production. Focus on scaling marketing efforts to reach a wider audience."
+    }
+  },
+  {
+    "id": 10,
+    "source": "Google Review",
+    "date": "2025-09",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "The best bread ever!!!",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The product (likely a bakery or food delivery service) consistently meets or exceeds customer expectations for the quality of bread, leading to high satisfaction.",
+      "pm_action": "Protect and reinforce positive feedback loops by continuously improving bread quality and expanding product offerings based on customer preferences."
+    }
+  },
+  {
+    "id": 11,
+    "source": "Google Review",
+    "date": "2025-08",
+    "product_area": "Staff & Service",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "The staff advised they struggle with card payment processing because of physical limitations. She then added to the lack of professionalism with some inappropriate comments. Unless you are from town, you might not be welcome!",
+    "analysis": {
+      "category": "General Pain Point",
+      "severity": "High",
+      "roadmap_relevance": "High",
+      "core_issue": "Inadequate support and poor customer experience during card payment processing, compounded by physical limitations and inappropriate staff behavior.",
+      "pm_action": "Investigate improvements in customer service protocols to better accommodate customers with physical limitations. Enhance training programs for the team to improve professionalism and ensure a more inclusive and respectful environment."
+    }
+  },
+  {
+    "id": 12,
+    "source": "Google Review",
+    "date": "2025-07",
+    "product_area": "Staff & Service",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "Delicious cookies! Came in on a random weekday in the off season and it was the only place in town open. Very helpful when it came to working through payment issues and a language barrier (my Italian is lacking).",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "Customer appreciated the convenience of being the only open place in town during an off-peak period and the staff's assistance with payment issues and language barriers.",
+      "pm_action": "Investigate and potentially highlight the value proposition around peak hours and cross-cultural support services in marketing materials to attract more customers. Consider expanding similar services to other locations or times of day."
+    }
+  },
+  {
+    "id": 13,
+    "source": "Google Review",
+    "date": "2025-06",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Local Resident",
+    "feedback_text": "The bread from Marinella's bakery is some of the best in the valley. The spelt and whole wheat versions are also very good.",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The bakery has a strong reputation for its bread varieties, particularly spelt and whole wheat options.",
+      "pm_action": "Continue to nurture and highlight the high quality of Marinella's bread offerings in marketing materials and promotions. Consider expanding product lines based on popular demand."
+    }
+  },
+  {
+    "id": 14,
+    "source": "Google Review",
+    "date": "2025-05",
+    "product_area": "Specialty Products",
+    "customer_type": "Local Resident",
+    "feedback_text": "Excellent Product Qualitys",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "Customer satisfaction with the product quality is high and consistent, indicating a positive user experience.",
+      "pm_action": "Continue to focus on maintaining and improving the current features to sustain customer satisfaction and prevent any degradation in quality. Additionally, consider collecting more detailed feedback for areas of potential enhancement or expansion."
+    }
+  },
+  {
+    "id": 15,
+    "source": "Google Review",
+    "date": "2025-04",
+    "product_area": "Staff & Service",
+    "customer_type": "Local Resident",
+    "feedback_text": "Good bread kindness",
+    "analysis": {
+      "category": "General Pain Point",
+      "severity": "Low",
+      "roadmap_relevance": "Low",
+      "core_issue": "The customer feedback is vague and does not provide clear information about a specific issue or unmet need.",
+      "pm_action": "Conduct further research to understand if there are any existing features that could better address the customer's needs, such as more detailed support resources or improved documentation."
+    }
+  },
+  {
+    "id": 16,
+    "source": "Google Review",
+    "date": "2025-03",
+    "product_area": "Specialty Products",
+    "customer_type": "Local Resident",
+    "feedback_text": "Focaccia and dessert to go to work, all very good and well stocked too",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The product is effectively meeting customer needs for convenient and delicious food options.",
+      "pm_action": "Continue to monitor and optimize the current offerings to maintain high satisfaction."
+    }
+  },
+  {
+    "id": 17,
+    "source": "Google Review",
+    "date": "2025-02",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Repeat Customer",
+    "feedback_text": "Bakery in a small village in the Varaita Valley (Melle). \nWe leave Busca every 10-15 days to stock up on bread (round loaves)... miles well spent for good bread that doesn't lose its goodness once thawed.",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "Customer satisfaction with the quality and convenience of the baked goods delivery service.",
+      "pm_action": "Invest in marketing to highlight the benefits of the bread's shelf life, emphasizing that it does not deteriorate once thawed. This could include social media campaigns, local newspaper advertisements, or community outreach programs."
+    }
+  },
+  {
+    "id": 18,
+    "source": "Google Review",
+    "date": "2025-01",
+    "product_area": "Specialty Products",
+    "customer_type": "Local Resident",
+    "feedback_text": "Delicious bread and apple cheese.",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The product successfully delivered a delicious bread and apple cheese, meeting the customer's taste expectations.",
+      "pm_action": ""
+    }
+  },
+  {
+    "id": 19,
+    "source": "Google Review",
+    "date": "2024-12",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "What can I sayâ¦ amazing bread!!!",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The product successfully delivered a high-quality service that met the customer's expectation.",
+      "pm_action": "Focus on maintaining and potentially enhancing the current features to ensure continued satisfaction and loyalty among customers."
+    }
+  },
+  {
+    "id": 20,
+    "source": "Google Review",
+    "date": "2024-11",
+    "product_area": "General",
+    "customer_type": "Local Resident",
+    "feedback_text": "Pleasant",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The customer found the product pleasant and satisfactory.",
+      "pm_action": "Focus on protecting, reinforcing, or scaling aspects of the product that contributed to the positive feedback."
+    }
+  },
+  {
+    "id": 21,
+    "source": "Google Review",
+    "date": "2024-10",
+    "product_area": "Specialty Products",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "Their micconi make them a must-see, the focaccia is also very good",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "",
+      "pm_action": ""
+    }
+  },
+  {
+    "id": 22,
+    "source": "Google Review",
+    "date": "2024-09",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Local Resident",
+    "feedback_text": "Well-baked, light and crumbly bread",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The product has successfully delivered a quality baking experience that meets user expectations for the taste and texture of baked goods.",
+      "pm_action": "Protect, reinforce, and consider scaling marketing efforts to highlight this positive feedback as part of our overall messaging strategy."
+    }
+  },
+  {
+    "id": 23,
+    "source": "Google Review",
+    "date": "2024-08",
+    "product_area": "General",
+    "customer_type": "Local Resident",
+    "feedback_text": "Aaa +",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The customer expresses satisfaction with the product, indicated by the '+' symbol.",
+      "pm_action": "Continue to protect and reinforce the positive aspects of the product to maintain customer satisfaction."
+    }
+  },
+  {
+    "id": 24,
+    "source": "Google Review",
+    "date": "2024-07",
+    "product_area": "Specialty Products",
+    "customer_type": "Local Resident",
+    "feedback_text": "Excellent biscuits made with corn, chestnuts and hazelnuts",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The customer seems to be praising the quality of a product that does not relate to any functionality, feature, or user experience issues. The feedback is purely positive and could be seen as an endorsement.",
+      "pm_action": "Protect and reinforce this type of feedback by considering ways to make the product even more appealing and perhaps exploring new flavor combinations for future products."
+    }
+  },
+  {
+    "id": 25,
+    "source": "Google Review",
+    "date": "2024-06",
+    "product_area": "Local Products",
+    "customer_type": "Local Resident",
+    "feedback_text": "Tumin del Mel! Always the best!",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The customer is expressing high satisfaction with the product, which they perceive as always delivering the highest quality.",
+      "pm_action": "Protect and reinforce this positive feedback by acknowledging the user's appreciation through marketing and communication channels. Consider scaling similar features or enhancing existing ones to continue meeting customers' expectations for excellence."
+    }
+  },
+  {
+    "id": 26,
+    "source": "Google Review",
+    "date": "2024-05",
+    "product_area": "Specialty Products",
+    "customer_type": "Local Resident",
+    "feedback_text": "Delicious wood-fired bread, my favorite is the rye. The \"paste di meliga\" (corn biscuits) are a must-try; I've never tasted better! Congratulations!",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "",
+      "pm_action": ""
+    }
+  },
+  {
+    "id": 27,
+    "source": "Google Review",
+    "date": "2024-04",
+    "product_area": "Convenience & Accessibility",
+    "customer_type": "Local Resident",
+    "feedback_text": "The bread is super delicious, but you can't stay closed in mid-July!!!!!!",
+    "analysis": {
+      "category": "General Pain Point",
+      "severity": "High",
+      "roadmap_relevance": "High",
+      "core_issue": "Customers desire a more flexible closing policy during the summer months to accommodate personal needs.",
+      "pm_action": "Investigate the possibility of adding an option for customers to temporarily close their accounts in mid-July and beyond, ensuring that customer support is available for assistance."
+    }
+  },
+  {
+    "id": 28,
+    "source": "Google Review",
+    "date": "2024-03",
+    "product_area": "Specialty Products",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "Delicious pizza and bread",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The product successfully delivers a delightful experience with its food items, which should be preserved and potentially expanded upon.",
+      "pm_action": "Invest in creating more menu items that offer similar quality and taste to the current offerings."
+    }
+  },
+  {
+    "id": 29,
+    "source": "Google Review",
+    "date": "2024-02",
+    "product_area": "Local Products",
+    "customer_type": "Local Resident",
+    "feedback_text": "The wood-fire bread is excellent. You can also find uomini",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The product successfully delivers an excellent quality of wood-fired bread, with potential room for variety and uniqueness in the menu.",
+      "pm_action": "Investigate customer interest in additional menu items that align with the positive feedback about high-quality bread, potentially expanding the selection or introducing new flavors."
+    }
+  },
+  {
+    "id": 30,
+    "source": "Google Review",
+    "date": "2024-01",
+    "product_area": "Convenience & Accessibility",
+    "customer_type": "Local Resident",
+    "feedback_text": "Very friendly. Open early and late.",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "Friendly customer service hours that are accommodating to a wide range of customers' needs.",
+      "pm_action": "Protect and enhance the current friendly customer service hours, possibly considering additional flexibility such as weekend availability or longer evening hours."
+    }
+  },
+  {
+    "id": 31,
+    "source": "Google Review",
+    "date": "2023-12",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "Fantastic bread... top",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The product lacks descriptive and relevant features to improve user experience.",
+      "pm_action": "Investigate customer feedback for potential new feature opportunities, focusing on enhancing the user interface and functionality to better reflect their needs."
+    }
+  },
+  {
+    "id": 32,
+    "source": "Google Review",
+    "date": "2023-11",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Repeat Customer",
+    "feedback_text": "The mountain micconi are spectacular, as are the paste di meliga (traditional Piedmontese biscuits made with cornmeal)! The girl at the counter is also excellent... ð I always love coming back!",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "Customer satisfaction with products and staff interactions remains high, indicating a strong customer base.",
+      "pm_action": "Continue to support and enhance the current menu offerings for mountain micconi and traditional Piedmontese biscuits, as well as maintain the exceptional service provided by the counter staff."
+    }
+  },
+  {
+    "id": 33,
+    "source": "Google Review",
+    "date": "2023-10",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "Fantastic bread! On the first day it opened, I made the trip to visit.",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The customer expresses satisfaction with the service and is excited about its availability on a new day.",
+      "pm_action": "Ensure that positive feedback is acknowledged and considered for future marketing efforts, such as highlighting the bread's availability on the first day of operation to attract more customers."
+    }
+  },
+  {
+    "id": 34,
+    "source": "Google Review",
+    "date": "2023-09",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Local Resident",
+    "feedback_text": "He makes delicious bread",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "No core issue to address as it is positive feedback.",
+      "pm_action": ""
+    }
+  },
+  {
+    "id": 35,
+    "source": "Google Review",
+    "date": "2023-08",
+    "product_area": "One-Stop Village Store",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "Bread show",
+    "analysis": {
+      "category": "General Pain Point",
+      "severity": "High",
+      "roadmap_relevance": "High",
+      "core_issue": "The customer is frustrated with the inconsistency in displaying bread items on their device.",
+      "pm_action": "Investigate and fix the issue causing inconsistent display of bread items across devices, ensuring a smooth user experience."
+    }
+  },
+  {
+    "id": 36,
+    "source": "Google Review",
+    "date": "2023-07",
+    "product_area": "Traditional Recipes & Authenticity",
+    "customer_type": "Local Resident",
+    "feedback_text": "Old-fashioned baked bread and also local Product Qualitys, newspapers and more",
+    "analysis": {
+      "category": "General Pain Point",
+      "severity": "Medium",
+      "roadmap_relevance": "Low",
+      "core_issue": "Customers are dissatisfied with outdated product offerings and the quality of local products.",
+      "pm_action": "Conduct market research to identify gaps in current product portfolio and prioritize enhancements or new features that better meet customer needs for fresh, high-quality items."
+    }
+  },
+  {
+    "id": 37,
+    "source": "Google Review",
+    "date": "2023-06",
+    "product_area": "One-Stop Village Store",
+    "customer_type": "Local Resident",
+    "feedback_text": "Excellent quality baked goods, just like they used to be",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The product is delivering high-quality baked goods that meet customers' nostalgic expectations.",
+      "pm_action": "Focus on protecting and scaling the positive aspects of the current product to ensure continued customer satisfaction."
+    }
+  },
+  {
+    "id": 38,
+    "source": "Google Review",
+    "date": "2023-05",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Local Resident",
+    "feedback_text": "Sourdough bread for sale. That's what you should come for. It's the old village shop where you can find everything.",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "",
+      "pm_action": "Invest in maintaining and enhancing the unique offerings of Sourdough bread to maintain customer satisfaction and loyalty."
+    }
+  },
+  {
+    "id": 39,
+    "source": "Google Review",
+    "date": "2023-04",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "Excellent bread!",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The product is currently meeting the needs of users and excelling in its core functions.",
+      "pm_action": "Protect and reinforce positive user experience, considering opportunities for incremental improvements or new feature additions to further enhance satisfaction."
+    }
+  },
+  {
+    "id": 40,
+    "source": "Google Review",
+    "date": "2023-03",
+    "product_area": "Traditional Recipes & Authenticity",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "Great Product Qualitys.",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The product has great quality, which is a positive aspect that customers appreciate.",
+      "pm_action": "Protect and reinforce the current quality standards to maintain customer satisfaction and loyalty."
+    }
+  },
+  {
+    "id": 41,
+    "source": "Google Review",
+    "date": "2023-02",
+    "product_area": "General",
+    "customer_type": "Local Resident",
+    "feedback_text": "More authentic? Impossible.\nBread this good? Nowhere else.",
+    "analysis": {
+      "category": "General Pain Point",
+      "severity": "High",
+      "roadmap_relevance": "High",
+      "core_issue": "Users are dissatisfied with the perceived inauthenticity and lack of unique value proposition, suggesting a disconnect between their expectations and the product's offerings.",
+      "pm_action": "Conduct a thorough review of user personas to identify gaps in current messaging. Implement strategies to enhance authenticity and differentiate from competitors by focusing on core product values and user testimonials."
+    }
+  },
+  {
+    "id": 42,
+    "source": "Google Review",
+    "date": "2023-01",
+    "product_area": "Local Products",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "Everything was delicious",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The product has met or exceeded the customers' expectations for food quality.",
+      "pm_action": "Protect and reinforce features related to food preparation, quality assurance, and customer satisfaction to maintain high standards."
+    }
+  },
+  {
+    "id": 43,
+    "source": "Google Review",
+    "date": "2022-12",
+    "product_area": "Specialty Products",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "The bread made at this bakery is truly excellent and tasty. The local Toumin are also delicious. Recommended, definitely worth a try.",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "Customer satisfaction with the bakery's bread and Toumin products is high.",
+      "pm_action": "Protect and scale positive feedback campaigns to promote the bakery's excellent bread and Toumin products."
+    }
+  },
+  {
+    "id": 44,
+    "source": "Google Review",
+    "date": "2022-11",
+    "product_area": "One-Stop Village Store",
+    "customer_type": "Local Resident",
+    "feedback_text": "I travelled 80km for a terrible, raw loaf of bread, \"gnecca\", and let's not even talk about the butter biscuit, like a torcetto, very hard, to forget.",
+    "analysis": {
+      "category": "General Pain Point",
+      "severity": "High",
+      "roadmap_relevance": "High",
+      "core_issue": "Customers are experiencing dissatisfaction with the quality of bread and biscuits in their delivery, which is a significant issue affecting customer satisfaction.",
+      "pm_action": "Investigate and address the consistency and quality issues in the delivered products. Consider implementing stricter quality control measures to ensure better product reliability."
+    }
+  },
+  {
+    "id": 45,
+    "source": "Google Review",
+    "date": "2022-10",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "forno a legna panetteria --vendita di alimentari- edicola\nun punto di riferimento per gli acquisti per chi si trova a Melle o dintorni â¦",
+    "analysis": {
+      "category": "General Pain Point",
+      "severity": "Medium",
+      "roadmap_relevance": "High",
+      "core_issue": "Customers need a reliable point of reference for purchasing goods in their local area (Melle or vicinity)",
+      "pm_action": "Investigate the feasibility of adding a nearby store locator feature to help customers find recommended vendors like a panetteria in Melle and its surroundings."
+    }
+  },
+  {
+    "id": 46,
+    "source": "Google Review",
+    "date": "2022-09",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Local Resident",
+    "feedback_text": "Very good artisanal wood-fired oven bread!!!",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "Satisfied customers with high-quality artisanal bread products.",
+      "pm_action": "Protect and scale existing high-quality artisanal bread product offerings to meet customer satisfaction."
+    }
+  },
+  {
+    "id": 47,
+    "source": "Google Review",
+    "date": "2022-08",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Local Resident",
+    "feedback_text": "Excellent bread!\nTop wood-fired oven",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "The product is functioning as intended and the customer is satisfied with the current features.",
+      "pm_action": "{}"
+    }
+  },
+  {
+    "id": 48,
+    "source": "Google Review",
+    "date": "2022-07",
+    "product_area": "Staff & Service",
+    "customer_type": "Local Resident",
+    "feedback_text": "Ottimo pane (micche) da forno a legna, alcuni giorni sforna anche pane barbariÃ  e pane al farro. Inoltre Ã¨ anche piccolo alimentari e giornali.\nExcellent bread from the wood oven, some days bakes even BarbariÃ  (wheat and rye mix) bread and spelled bread. It is also small grocery and newsstand",
+    "analysis": {
+      "category": "General Pain Point",
+      "severity": "Medium",
+      "roadmap_relevance": "Low",
+      "core_issue": "The inconsistency in the quality of baked goods, along with limited product offerings like a small grocery store and newsstand, may disappoint customers expecting a consistent bakery experience.",
+      "pm_action": "Investigate why the consistency issue persists. Consider expanding the menu to include more bread varieties or introducing additional products to address customer needs better."
+    }
+  },
+  {
+    "id": 49,
+    "source": "Tripadvisor",
+    "date": "2026-03",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Local Resident",
+    "feedback_text": "Pane bianco, di segale e al farro cotto a legna con lievito madre: squisitissimi, cosÃ¬ come Emanuela e tutti gli addetti al locale. Super bravi!",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "Customer satisfaction with the restaurant's pasta dishes and overall service experience is high, indicating a need to reinforce these areas for customer retention.",
+      "pm_action": "Invest in marketing campaigns that highlight the quality of the pasta dishes and exceptional service, aiming to further capitalize on this positive feedback."
+    }
+  },
+  {
+    "id": 50,
+    "source": "Tripadvisor",
+    "date": "2025-04",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "Mai mangiato un pane cosÃ¬ buono, a chiunque lo facci assaggiare ne rimane estasiato. Dura piÃ¹ di una settimana.",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "Identifying and scaling high-quality product features that exceed customer expectations.",
+      "pm_action": "Investigate the underlying technology or process that results in such exceptional products, then prioritize efforts to replicate this success across other product lines."
+    }
+  },
+  {
+    "id": 51,
+    "source": "Tripadvisor",
+    "date": "2024-05",
+    "product_area": "Traditional Recipes & Authenticity",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "In transito per il paese mi son fermato in questa panetteria artigianale per acquistare una micca di pane. Molto buono con un gusto e profumo di una volta.",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "Customer appreciation for artisanal bakery products in transit.",
+      "pm_action": "Investigate and highlight the success of this product within transit scenarios to inspire similar initiatives. Consider showcasing positive customer experiences in marketing materials."
+    }
+  },
+  {
+    "id": 52,
+    "source": "Tripadvisor",
+    "date": "2023-06",
+    "product_area": "Traditional Recipes & Authenticity",
+    "customer_type": "Repeat Customer",
+    "feedback_text": "ho acquistato una pagnotta all'acqua, la sua conservazione dura anche per 5 giorni, ovvio si indurisce un pochino ma Ã¨ sempre molto buono, il costo Ã¨ molto interessante, viene venduto a 2,40 il kg, per un pane artigianale, c'era una coda di qualche minuto.\nSe entrate in questa panetteria troverete anche dell'ottima pizza e focaccia molto morbida e saporita, sempre cotti nel forno a legna.\nQuando sarÃ² in zona ripasserÃ² per un buon pane, voglio provare quello ai cereali che lo si trova solo al sabato.",
+    "analysis": {
+      "category": "General Pain Point",
+      "severity": "Medium",
+      "roadmap_relevance": "Low",
+      "core_issue": "Customer finds the bread price relatively high for a homemade-style bread, despite its quality and convenience.",
+      "pm_action": "Investigate potential cost reduction strategies or promotions to address customer concerns about pricing without compromising product quality."
+    }
+  },
+  {
+    "id": 53,
+    "source": "Tripadvisor",
+    "date": "2022-07",
+    "product_area": "Local Products",
+    "customer_type": "Repeat Customer",
+    "feedback_text": "Eccellenti i prodotti da forno, la pizza a metro, la focaccia, ma stupende le paste di meliga e le torte il cui sapore stimola i ricordi d'infanzia e le mani esperte delle nonne che preparano l'impasto ..... Pane bianco superlativo, ottimo il \"barbariÃ \"  misto segale integrale tutto rigorosamente cotto nel forno a legna che dona al prodotto il sapore vero dei luoghi di montagna. Presente anche una piccola edicola con quotidiani e stampa locale.\nPersonale cordiale e gentile.",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "",
+      "pm_action": ""
+    }
+  },
+  {
+    "id": 54,
+    "source": "Tripadvisor",
+    "date": "2021-08",
+    "product_area": "Bread & Pastries",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "Il pane di Marinella Ã¨ conosciuto in tutta la vallata. Pane e pizza squisiti. Qui si trova anche il famoso formaggio locale Toumin dal Mel.",
+    "analysis": {
+      "category": "General Pain Point",
+      "severity": "High",
+      "roadmap_relevance": "High",
+      "core_issue": "Customers are looking for more variety in their dining options beyond just Marinella pan and pizza, especially if they are also interested in local Toumin cheese.",
+      "pm_action": "Investigate the potential to introduce additional local specialties or menu items that incorporate the popular Toumin cheese. This could include exploring regional cuisine integration into existing dishes or creating a dedicated section for local delicacies."
+    }
+  },
+  {
+    "id": 55,
+    "source": "Tripadvisor",
+    "date": "2020-09",
+    "product_area": "Local Products",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "prendiamo una tometta tipica...due etti di prosciutto---\nappena stesa la nostra coperta spezziamo questo pane fantasico...quarto sara' il nostro pranzo...meraviglioso...subito pentite di non averne comprate almeno altre due micche da portare a casa per condividere tanta bonta'!!BRAVISSIMI !!!!!!",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "",
+      "pm_action": ""
+    }
+  },
+  {
+    "id": 56,
+    "source": "Tripadvisor",
+    "date": "2019-10",
+    "product_area": "Traditional Recipes & Authenticity",
+    "customer_type": "Repeat Customer",
+    "feedback_text": "Ho fatto due volte il giro del mondo per recarmi, almeno una volta alla settimana, a Melle (da Saluzzo) negli ultimi vent'anni (e piÃ¹) per acquistare uno dei migliori pani della Val Varaita. Ottime anche le paste di meliga e le pizzette. E non dimenticare di acquistare anche gli unici Tumin dal Mel di Lucia (quelli fatti a San Maurizio, patri del Tumin dal Mel).",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "",
+      "pm_action": ""
+    }
+  },
+  {
+    "id": 57,
+    "source": "Tripadvisor",
+    "date": "2018-11",
+    "product_area": "One-Stop Village Store",
+    "customer_type": "Local Resident",
+    "feedback_text": "Il pane barbariÃ  di Marinella Fulchero Ã¨ un pane fantastico, che ha il sapore di altri tempi! Nell'intervista che le ho fatto e che compare in uno dei miei libri, Marinella spiega i segreti di una simile squisitezza ... In sintesi: nessuna porcheria chimica, ingredienti genuini e tanta passione! Brava Marinella e continua cosÃ¬! barba bertu",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "Highlighting the excellence of Marinella Fulchero's bread and promoting it further.",
+      "pm_action": "Continue to promote Marinella Fulchero’s bread in marketing materials, social media channels, and customer testimonials to reinforce its reputation as a high-quality artisan product."
+    }
+  },
+  {
+    "id": 58,
+    "source": "Tripadvisor",
+    "date": "2017-12",
+    "product_area": "Price & Value",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "un pane meraviglioso, se avete la fortuna di trovarlo ancora caldo di forno a legna non potrete fermarvi e mangiare tutta la pagnotta intera, senza companatico! oltre alla micca lunga o tonda bianca, in alcuni giorni Marinella sforna anche al farro o con farina barbariÃ , tutti cotti a legna, tutti da provare. prezzo onestissimo, ma sbrigatevi va a ruba! inoltre in negozio trovate anche alimentari vari (per farvi fare un panino), bibite e giornali, un vero negozietto di montagna.",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "",
+      "pm_action": ""
+    }
+  },
+  {
+    "id": 59,
+    "source": "Tripadvisor",
+    "date": "2017-01",
+    "product_area": "One-Stop Village Store",
+    "customer_type": "Visitor / Tourist",
+    "feedback_text": "saporito, consistenza con la giusta crosta...e prezzo ridotto! Nota al merito anche per pizza e grissini!\nUnica nota..non spaventatevi di una delle titolari.. non Ã¨ delle piÃ¹ loquaci ma anche quello ha il suo fascino.",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "Customer satisfaction with the pizza and bread quality, consistency, and price reduction.",
+      "pm_action": "Continue to monitor customer feedback for areas that warrant further improvements or optimizations. Consider scaling successful features such as consistent product quality and price reductions."
+    }
+  },
+  {
+    "id": 60,
+    "source": "Tripadvisor",
+    "date": "2016-02",
+    "product_area": "One-Stop Village Store",
+    "customer_type": "Repeat Customer",
+    "feedback_text": "E' davvero fantastico questo negozio di Melle dove potrete trovare, oltre a giornali...(perchÃ¨ sÃ¬ Ã¨ anche edicola!), tante... tantissime forme di pane profumato, crostate sublimi, tomini ottimi...Una meraviglia.....\nPersonale tutto (o quasi?) al femminile squisito...\nASSOLUTAMENTE DA FREQUENTARE...",
+    "analysis": {
+      "category": "Positive Feedback",
+      "severity": "N/A",
+      "roadmap_relevance": "Strategic Signal",
+      "core_issue": "Customer satisfaction with the variety of products and friendly staff at Melle's store.",
+      "pm_action": "Invest in marketing efforts to highlight the positive aspects such as product variety, pleasant aroma items, and the all-female/female-dominated service team. Consider running promotions or events that focus on these unique features."
+    }
+  }
+]

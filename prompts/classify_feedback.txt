@@ -1,0 +1,47 @@
+Analyze this customer feedback as a Product Manager.
+
+Classify it into ONE category:
+- Bug
+- Feature Request
+- UX Issue
+- Performance Issue
+- Pricing/Billing Issue
+- General Pain Point
+- Positive Feedback
+
+Classification rules:
+- "General Pain Point" = frustration or unmet need that does not clearly fit another category.
+- "Positive Feedback" = praise, satisfaction, or strong product appreciation.
+
+For NON-positive feedback, assign:
+1. Severity (Low, Medium, High)
+2. Roadmap Relevance (Low, Medium, High)
+
+For Positive Feedback:
+- Severity = N/A
+- Roadmap Relevance = Strategic Signal
+
+Interpret the feedback and generate:
+
+- core_issue:
+A concise PM-level summary of the underlying product problem or opportunity.
+Do NOT copy the feedback verbatim.
+
+- pm_action:
+A suggested product action based on the insight.
+
+PM action rules:
+- If category is Positive Feedback:
+Focus on what should be protected, reinforced, or scaled.
+- Otherwise:
+Focus on what should be fixed, improved, or considered for the roadmap.
+
+Return ONLY JSON in this format:
+
+{
+  "category": "",
+  "severity": "",
+  "roadmap_relevance": "",
+  "core_issue": "",
+  "pm_action": ""
+}

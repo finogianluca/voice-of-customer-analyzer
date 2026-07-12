@@ -1,0 +1,9 @@
+product_area,frequency,reach_score,avg_impact,avg_confidence,implementation_effort,effort_score,rice_score,priority_recommendation
+Notifications,4,2,2.0,1.0,Low,1,4.0,Prioritize Now
+Transaction Categorization,3,2,2.33,1.0,Medium,2,2.33,Consider Next
+Bank Sync,5,3,2.2,0.9,High,3,1.98,Monitor
+Tax Reports,4,2,1.75,0.94,Medium,2,1.64,Monitor
+Dashboard,4,2,1.5,0.88,Medium,2,1.31,Monitor
+Cashflow Forecasting,4,2,1.75,0.94,High,3,1.09,Low Priority
+Invoices,4,2,1.25,0.81,Medium,2,1.02,Low Priority
+Multi-account Management,2,1,2.0,1.0,High,3,0.67,Low Priority

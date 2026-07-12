@@ -1,0 +1,31 @@
+id,source,date,product_area,customer_type,feedback_text
+1,App Store,2026-06-01,Bank Sync,Freelancer,My bank connection disconnects every few days and I have to reconnect it.
+2,Support Ticket,2026-06-01,Invoices,SMB Owner,I need recurring invoices for monthly clients.
+3,Survey,2026-06-02,Dashboard,Freelancer,The dashboard is too crowded and I can’t find my upcoming payments.
+4,App Store,2026-06-02,Cashflow Forecasting,SMB Owner,Forecasts seem inaccurate when invoices are overdue.
+5,Support Ticket,2026-06-03,Tax Reports,Accountant,Exported tax reports are missing VAT details.
+6,App Store,2026-06-03,Notifications,Freelancer,Budget alerts arrive too late.
+7,Survey,2026-06-04,Transaction Categorization,Freelancer,The app keeps categorizing Uber rides as food.
+8,Support Ticket,2026-06-04,Multi-account Management,SMB Owner,I can’t merge business and personal accounts into one view.
+9,App Store,2026-06-05,Bank Sync,Freelancer,Plaid sync fails with my Belgian bank.
+10,Survey,2026-06-05,Invoices,Freelancer,Would love automatic payment reminders for clients.
+11,App Store,2026-06-06,Cashflow Forecasting,SMB Owner,I want to simulate best and worst-case scenarios.
+12,Support Ticket,2026-06-06,Dashboard,SMB Owner,Graphs take too long to load.
+13,Survey,2026-06-07,Tax Reports,Freelancer,Tax categories are confusing for self-employed users.
+14,App Store,2026-06-07,Notifications,Freelancer,Too many push notifications. Let me customize them.
+15,Support Ticket,2026-06-08,Transaction Categorization,Accountant,Bulk editing categories would save me hours.
+16,Survey,2026-06-08,Bank Sync,SMB Owner,Transactions sometimes appear duplicated.
+17,App Store,2026-06-09,Invoices,Freelancer,The PDF invoices look unprofessional.
+18,Support Ticket,2026-06-09,Cashflow Forecasting,Freelancer,Forecast doesn’t account for subscriptions.
+19,Survey,2026-06-10,Dashboard,Freelancer,Love the dashboard but I want simpler KPI cards.
+20,App Store,2026-06-10,Tax Reports,SMB Owner,Need country-specific tax templates.
+21,Support Ticket,2026-06-11,Bank Sync,Freelancer,Connecting Revolut is impossible.
+22,Survey,2026-06-11,Notifications,SMB Owner,Please notify me before invoices are due.
+23,App Store,2026-06-12,Multi-account Management,Freelancer,Switching between accounts is too slow.
+24,Support Ticket,2026-06-12,Transaction Categorization,SMB Owner,AI suggestions for categories are often wrong.
+25,Survey,2026-06-13,Invoices,Freelancer,Need invoice templates for consulting.
+26,App Store,2026-06-13,Cashflow Forecasting,SMB Owner,Forecast charts are hard to understand.
+27,Support Ticket,2026-06-14,Dashboard,Accountant,Need exportable dashboards for clients.
+28,Survey,2026-06-14,Tax Reports,Freelancer,I can’t separate personal and business expenses easily.
+29,App Store,2026-06-15,Bank Sync,SMB Owner,Syncing takes forever after weekends.
+30,Support Ticket,2026-06-15,Notifications,Freelancer,Reminder emails go to spam sometimes.

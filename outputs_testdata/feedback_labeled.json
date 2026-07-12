@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "source": "App Store",
+    "date": "2026-06-01",
+    "product_area": "Bank Sync",
+    "customer_type": "Freelancer",
+    "feedback_text": "My bank connection disconnects every few days and I have to reconnect it.",
+    "analysis": {
+      "category": "Performance Issue",
+      "severity": "High",
+      "roadmap_relevance": "High",
+      "core_issue": "Inconsistent stability of the bank integration leading to frequent disconnections.",
+      "pm_action": "Investigate and prioritize the optimization or replacement of the bank integration API to improve reliability and reduce disconnection frequency."
+    }
+  },
+  {
+    "id": 2,
+    "source": "Support Ticket",
+    "date": "2026-06-01",
+    "product_area": "Invoices",
+    "customer_type": "SMB Owner",
+    "feedback_text": "I need recurring invoices for monthly clients.",
+    "analysis": {
+      "category": "Feature Request",
+      "severity": "Low",
+      "roadmap_relevance": "Medium",
+      "core_issue": "Clients require a convenient way to receive recurring invoices on a monthly basis.",
+      "pm_action": "Implement an option within the settings for clients to request recurring billing, and enhance the invoice generation process to accommodate this feature."
+    }
+  },
+  {
+    "id": 3,
+    "source": "Survey",
+    "date": "2026-06-02",
+    "product_area": "Dashboard",
+    "customer_type": "Freelancer",
+    "feedback_text": "The dashboard is too crowded and I can’t find my upcoming payments.",
+    "analysis": {
+      "category": "UX Issue",
+      "severity": "Medium",
+      "roadmap_relevance": "High",
+      "core_issue": "Users struggle to locate their upcoming payments due to a cluttered dashboard.",
+      "pm_action": "Implement better organization and categorization of payment information in the dashboard to improve usability."
+    }
+  },
+  {
+    "id": 4,
+    "source": "App Store",
+    "date": "2026-06-02",
+    "product_area": "Cashflow Forecasting",
+    "customer_type": "SMB Owner",
+    "feedback_text": "Forecasts seem inaccurate when invoices are overdue.",
+    "analysis": {
+      "category": "Performance Issue",
+      "severity": "Medium",
+      "roadmap_relevance": "High",
+      "core_issue": "Inaccurate forecasting due to delayed invoice processing.",
+      "pm_action": "Investigate and optimize the algorithm responsible for generating forecasts, especially when invoices are overdue. Implement a notification system to alert users of potential forecast inaccuracies."
+    }
+  },
+  {
+    "id": 5,
+    "source": "Support Ticket",
+    "date": "2026-06-03",
+    "product_area": "Tax Reports",
+    "customer_type": "Accountant",
+    "feedback_text": "Exported tax reports are missing VAT details.",
+    "analysis": {
+      "category": "Performance Issue",
+      "severity": "Medium",
+      "roadmap_relevance": "High",
+      "core_issue": "VAT details are not included in exported tax reports, leading to incomplete information.",
+      "pm_action": "Investigate and fix the export process to ensure all necessary details (including VAT) are included in exported tax reports."
+    }
+  },
+  {
+    "id": 6,
+    "source": "App Store",
+    "date": "2026-06-03",
+    "product_area": "Notifications",
+    "customer_type": "Freelancer",
+    "feedback_text": "Budget alerts arrive too late.",
+    "analysis": {
+      "category": "Performance Issue",
+      "severity": "Medium",
+      "roadmap_relevance": "High",
+      "core_issue": "The system's alert latency is high, causing budget notifications to be delivered after the actual budget usage exceeds limits.",
+      "pm_action": "Investigate and optimize backend processes to reduce alert latency. Prioritize improvements in customer experience related to budget alerts."
+    }
+  },
+  {
+    "id": 7,
+    "source": "Survey",
+    "date": "2026-06-04",
+    "product_area": "Transaction Categorization",
+    "customer_type": "Freelancer",
+    "feedback_text": "The app keeps categorizing Uber rides as food.",
+    "analysis": {
+      "category": "UX Issue",
+      "severity": "Medium",
+      "roadmap_relevance": "High",
+      "core_issue": "The user interface is misclassifying Uber ride types, which can cause confusion and affect the overall user experience.",
+      "pm_action": "Investigate why Uber rides are being incorrectly categorized as food. Optimize or update the app's categorization logic to ensure accurate classification of different types of trips."
+    }
+  },
+  {
+    "id": 8,
+    "source": "Support Ticket",
+    "date": "2026-06-04",
+    "product_area": "Multi-account Management",
+    "customer_type": "SMB Owner",
+    "feedback_text": "I can’t merge business and personal accounts into one view.",
+    "analysis": {
+      "category": "UX Issue",
+      "severity": "Medium",
+      "roadmap_relevance": "High",
+      "core_issue": "Users are unable to combine their personal and business account views, which could lead to a disjointed user experience.",
+      "pm_action": "Investigate the technical limitations preventing the merging of accounts and explore ways to implement this feature in future updates."
+    }
+  },
+  {
+    "id": 9,
+    "source": "App Store",
+    "date": "2026-06-05",
+    "product_area": "Bank Sync",
+    "customer_type": "Freelancer",
+    "feedback_text": "Plaid sync fails with my Belgian bank.",
+    "analysis": {
+      "category": "Feature Request",
+      "severity": "Low",
+      "roadmap_relevance": "Low",
+      "core_issue": "The product does not support syncing with Belgian banks.",
+      "pm_action": "Investigate adding support for Belgian banks in the Plaid sync feature."
+    }
+  },
+  {
+    "id": 10,
+    "source": "Survey",
+    "date": "2026-06-05",
+    "product_area": "Invoices",
+    "customer_type": "Freelancer",
+    "feedback_text": "Would love automatic payment reminders for clients.",
+    "analysis": {
+      "category": "Feature Request",
+      "severity": "Low",
+      "roadmap_relevance": "Medium",
+      "core_issue": "Clients need automated payment reminder notifications to ensure timely payments.",
+      "pm_action": "Implement a feature that sends automatic payment reminders for clients."
+    }
+  },
+  {
+    "id": 11,
+    "source": "App Store",
+    "date": "2026-06-06",
+    "product_area": "Cashflow Forecasting",
+    "customer_type": "SMB Owner",
+    "feedback_text": "I want to simulate best and worst-case scenarios.",
+    "analysis": {
+      "category": "Feature Request",
+      "severity": "Low",
+      "roadmap_relevance": "Medium",
+      "core_issue": "Users need the ability to simulate both the best and worst-case scenarios for their product.",
+      "pm_action": "Add functionality to allow users to easily set up and run simulations of different scenarios within the current platform."
+    }
+  },
+  {
+    "id": 12,
+    "source": "Support Ticket",
+    "date": "2026-06-06",
+    "product_area": "Dashboard",
+    "customer_type": "SMB Owner",
+    "feedback_text": "Graphs take too long to load.",
+    "analysis": {
+      "category": "Performance Issue",
+      "severity": "Medium",
+      "roadmap_relevance": "High",
+      "core_issue": "User experience is negatively impacted by slow graph loading times, which could lead to user frustration and decreased engagement.",
+      "pm_action": "Investigate and optimize the backend processes that affect graph load times. Consider implementing caching mechanisms to reduce the load on servers during repeated visits or refreshes."
+    }
+  },
+  {
+    "id": 13,
+    "source": "Survey",
+    "date": "2026-06-07",
+    "product_area": "Tax Reports",
+    "customer_type": "Freelancer",
+    "feedback_text": "Tax categories are confusing for self-employed users.",
+    "analysis": {
+      "category": "UX Issue",
+      "severity": "Medium",
+      "roadmap_relevance": "High",
+      "core_issue": "The tax category selection process is complex and user-unfriendly for self-employed individuals, leading to confusion.",
+      "pm_action": "Investigate ways to simplify the tax categories and provide clearer instructions or tooltips. Consider redesigning the interface to make it more intuitive."
+    }
+  },
+  {
+    "id": 14,
+    "source": "App Store",
+    "date": "2026-06-07",
+    "product_area": "Notifications",
+    "customer_type": "Freelancer",
+    "feedback_text": "Too many push notifications. Let me customize them.",
+    "analysis": {
+      "category": "UX Issue",
+      "severity": "Medium",
+      "roadmap_relevance": "High",
+      "core_issue": "Users desire personalized control over the frequency and types of push notifications they receive.",
+      "pm_action": "Implement a settings page where users can customize notification preferences, including customizing which apps or features trigger notifications, setting limits on daily/weekly notifications for each app, and allowing users to manage notifications in bulk for multiple apps at once."
+    }
+  },
+  {
+    "id": 15,
+    "source": "Support Ticket",
+    "date": "2026-06-08",
+    "product_area": "Transaction Categorization",
+    "customer_type": "Accountant",
+    "feedback_text": "Bulk editing categories would save me hours.",
+    "analysis": {
+      "category": "Feature Request",
+      "severity": "Medium",
+      "roadmap_relevance": "High",
+      "core_issue": "Users desire a more efficient method for managing and updating category data, which can significantly reduce their time spent on administrative tasks.",
+      "pm_action": "Implement bulk editing functionality in the next development cycle to enhance user productivity."
+    }
+  },
+  {
+    "id": 16,
+    "source": "Survey",
+    "date": "2026-06-08",
+    "product_area": "Bank Sync",
+    "customer_type": "SMB Owner",
+    "feedback_text": "Transactions sometimes appear duplicated.",
+    "analysis": {
+      "category": "Performance Issue",
+      "severity": "Medium",
+      "roadmap_relevance": "High",
+      "core_issue": "Duplicate transactions are appearing, causing confusion and potential data integrity issues.",
+      "pm_action": "Investigate and resolve the root cause of duplicate transactions. Consider implementing a transaction reconciliation process to ensure accuracy."
+    }
+  },
+  {
+    "id": 17,
+    "source": "App Store",
+    "date": "2026-06-09",
+    "product_area": "Invoices",
+    "customer_type": "Freelancer",
+    "feedback_text": "The PDF invoices look unprofessional.",
+    "analysis": {
+      "category": "UX Issue",
+      "severity": "Medium",
+      "roadmap_relevance": "High",
+      "core_issue": "Inconsistent and unprofessional appearance of PDF invoices, impacting user satisfaction.",
+      "pm_action": "Revise the invoice design to improve professionalism and consistency across different platforms. Conduct usability tests with users to gather feedback on preferred styles and ensure accessibility."
+    }
+  },
+  {
+    "id": 18,
+    "source": "Support Ticket",
+    "date": "2026-06-09",
+    "product_area": "Cashflow Forecasting",
+    "customer_type": "Freelancer",
+    "feedback_text": "Forecast doesn’t account for subscriptions.",
+    "analysis": {
+      "category": "UX Issue",
+      "severity": "Medium",
+      "roadmap_relevance": "High",
+      "core_issue": "The forecasting feature does not accurately consider subscription-based usage patterns, leading to inaccurate results and frustration.",
+      "pm_action": "Investigate how subscriptions are integrated into the forecasting model. Consider adding a setting or option within the settings menu where users can specify whether their data should include subscription-based activities for accurate forecasts."
+    }
+  },
+  {
+    "id": 19,
+    "source": "Survey",
+    "date": "2026-06-10",
+    "product_area": "Dashboard",
+    "customer_type": "Freelancer",
+    "feedback_text": "Love the dashboard but I want simpler KPI cards.",
+    "analysis": {
+      "category": "Feature Request",
+      "severity": "Low",
+      "roadmap_relevance": "Medium",
+      "core_issue": "Users desire simplified and easier-to-use Key Performance Indicator (KPI) card functionality within the dashboard.",
+      "pm_action": "Design a feature to create simpler KPI cards for users, prioritizing this on the product roadmap."
+    }
+  },
+  {
+    "id": 20,
+    "source": "App Store",
+    "date": "2026-06-10",
+    "product_area": "Tax Reports",
+    "customer_type": "SMB Owner",
+    "feedback_text": "Need country-specific tax templates.",
+    "analysis": {
+      "category": "Feature Request",
+      "severity": "Low",
+      "roadmap_relevance": "Medium",
+      "core_issue": "Customers require customized tax calculation tools tailored to specific countries.",
+      "pm_action": "Develop and implement a feature allowing users to upload or generate country-specific tax templates for seamless tax calculations."
+    }
+  },
+  {
+    "id": 21,
+    "source": "Support Ticket",
+    "date": "2026-06-11",
+    "product_area": "Bank Sync",
+    "customer_type": "Freelancer",
+    "feedback_text": "Connecting Revolut is impossible.",
+    "analysis": {
+      "category": "Feature Request",
+      "severity": "High",
+      "roadmap_relevance": "High",
+      "core_issue": "The feature to connect with the Revolut account is missing or not functioning properly.",
+      "pm_action": "Investigate and implement a solution for connecting Revolut accounts, as this functionality has been requested by users."
+    }
+  },
+  {
+    "id": 22,
+    "source": "Survey",
+    "date": "2026-06-11",
+    "product_area": "Notifications",
+    "customer_type": "SMB Owner",
+    "feedback_text": "Please notify me before invoices are due.",
+    "analysis": {
+      "category": "General Pain Point",
+      "severity": "Medium",
+      "roadmap_relevance": "High",
+      "core_issue": "Need for timely notification of invoice due dates to avoid financial surprises.",
+      "pm_action": "Implement a system that sends reminders or notifications before invoices are due."
+    }
+  },
+  {
+    "id": 23,
+    "source": "App Store",
+    "date": "2026-06-12",
+    "product_area": "Multi-account Management",
+    "customer_type": "Freelancer",
+    "feedback_text": "Switching between accounts is too slow.",
+    "analysis": {
+      "category": "Performance Issue",
+      "severity": "Medium",
+      "roadmap_relevance": "High",
+      "core_issue": "User experience degradation due to account switching operations taking longer than expected.",
+      "pm_action": "Investigate and optimize the performance of the code responsible for switching between accounts, focusing on user interface rendering and backend API calls. Prioritize addressing this issue in the upcoming release cycle."
+    }
+  },
+  {
+    "id": 24,
+    "source": "Support Ticket",
+    "date": "2026-06-12",
+    "product_area": "Transaction Categorization",
+    "customer_type": "SMB Owner",
+    "feedback_text": "AI suggestions for categories are often wrong.",
+    "analysis": {
+      "category": "UX Issue",
+      "severity": "High",
+      "roadmap_relevance": "High",
+      "core_issue": "The AI categorization system frequently produces inaccurate results, leading to user frustration and misclassification of data.",
+      "pm_action": "Investigate and improve the machine learning models used for category suggestions. Conduct A/B testing with different algorithms to identify the most accurate one solution."
+    }
+  },
+  {
+    "id": 25,
+    "source": "Survey",
+    "date": "2026-06-13",
+    "product_area": "Invoices",
+    "customer_type": "Freelancer",
+    "feedback_text": "Need invoice templates for consulting.",
+    "analysis": {
+      "category": "Feature Request",
+      "severity": "Low",
+      "roadmap_relevance": "Medium",
+      "core_issue": "Customers require customizable invoice templates to better suit their specific needs during consulting engagements.",
+      "pm_action": "Develop and implement a feature that allows users to create, save, and reuse customized invoice templates. This should be prioritized for future product updates."
+    }
+  },
+  {
+    "id": 26,
+    "source": "App Store",
+    "date": "2026-06-13",
+    "product_area": "Cashflow Forecasting",
+    "customer_type": "SMB Owner",
+    "feedback_text": "Forecast charts are hard to understand.",
+    "analysis": {
+      "category": "UX Issue",
+      "severity": "Medium",
+      "roadmap_relevance": "High",
+      "core_issue": "Users find the forecast chart interface confusing and difficult to interpret.",
+      "pm_action": "Conduct user research to identify common points of confusion in the forecast charts. Collaborate with designers to simplify the UI and improve clarity. Integrate tooltips or interactive explanations to enhance understanding."
+    }
+  },
+  {
+    "id": 27,
+    "source": "Support Ticket",
+    "date": "2026-06-14",
+    "product_area": "Dashboard",
+    "customer_type": "Accountant",
+    "feedback_text": "Need exportable dashboards for clients.",
+    "analysis": {
+      "category": "Feature Request",
+      "severity": "Low",
+      "roadmap_relevance": "Medium",
+      "core_issue": "The product lacks the functionality to allow users to export their custom dashboards to clients in a usable format.",
+      "pm_action": "Design and implement an export feature for dashboards, ensuring it supports various formats (e.g., PDF, CSV) and complies with security policies."
+    }
+  },
+  {
+    "id": 28,
+    "source": "Survey",
+    "date": "2026-06-14",
+    "product_area": "Tax Reports",
+    "customer_type": "Freelancer",
+    "feedback_text": "I can’t separate personal and business expenses easily.",
+    "analysis": {
+      "category": "UX Issue",
+      "severity": "Medium",
+      "roadmap_relevance": "High",
+      "core_issue": "Users find it difficult to distinguish between personal and business expenses within the product.",
+      "pm_action": "Implement a clearer separation feature that allows users to easily categorize their expenses as either personal or business. This should include visual cues, labels, or filters for better user experience."
+    }
+  },
+  {
+    "id": 29,
+    "source": "App Store",
+    "date": "2026-06-15",
+    "product_area": "Bank Sync",
+    "customer_type": "SMB Owner",
+    "feedback_text": "Syncing takes forever after weekends.",
+    "analysis": {
+      "category": "Performance Issue",
+      "severity": "Medium",
+      "roadmap_relevance": "High",
+      "core_issue": "Improper handling of weekend syncs causing significant performance degradation.",
+      "pm_action": "Investigate and optimize the weekend sync process to reduce latency and improve user experience."
+    }
+  },
+  {
+    "id": 30,
+    "source": "Support Ticket",
+    "date": "2026-06-15",
+    "product_area": "Notifications",
+    "customer_type": "Freelancer",
+    "feedback_text": "Reminder emails go to spam sometimes.",
+    "analysis": {
+      "category": "Performance Issue",
+      "severity": "Medium",
+      "roadmap_relevance": "High",
+      "core_issue": "The email delivery system is unreliable, causing reminder emails to end up in the spam folder.",
+      "pm_action": "Investigate and improve the email deliverability by optimizing the sending protocols and content. Consider implementing bounce handling strategies to prevent future issues."
+    }
+  }
+]
