@@ -1,5 +1,7 @@
 # Local Voice of Customer (VoC) Analyzer
 
+Privacy-first Voice of Customer analyzer that uses local LLMs to transform unstructured customer feedback into evidence-based product recommendations and strengths-based insights.
+
 ## Overview
 
 Product Managers constantly deal with messy customer feedback spread across surveys, app reviews, support tickets, and customer interviews.
@@ -165,6 +167,17 @@ Designed for stakeholder communication and product discussions.
 
 ---
 
+## Repository Contents
+
+This repository includes two example datasets and outputs:
+
+- `sample_outputs/` contains outputs generated from a synthetic dataset used to demonstrate the RICE prioritization workflow.
+- `outputs/` contains anonymized outputs generated from a real-world bakery dataset that motivated the introduction of the Strength Analysis framework.
+- `data/feedback_raw_testdata.csv` contains synthetic customer feedback used for testing and demonstration.
+- `data/feedback_raw.csv` contains an anonymized sample of real customer reviews used for the bakery case study.
+
+---
+
 ## Demo
 
 ### PM Insight Report
@@ -201,6 +214,7 @@ voice-of-customer-analyzer/
 ├── data/
 ├── prompts/
 ├── scripts/
+├── sample_outputs/
 ├── outputs/
 │   ├── feedback_labeled.json
 │   ├── pm_insight_report.md
