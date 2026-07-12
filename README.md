@@ -169,23 +169,15 @@ Designed for stakeholder communication and product discussions.
 
 ### PM Insight Report
 
-*Add screenshot here*
-
-```markdown
 ![PM Report](screenshots/pm_report.png)
-```
 
 ### RICE Prioritization
 
-```markdown
 ![RICE Prioritization](screenshots/rice_chart.png)
-```
 
 ### Strength Analysis
 
-```markdown
 ![Strength Analysis](screenshots/strengths_chart.png)
-```
 
 ---
 
