@@ -53,7 +53,17 @@ def main():
     grouped = defaultdict(list)
 
     for item in data:
+        analysis = item.get("analysis")
+        if (not isinstance(analysis, dict) or "error" in analysis
+                or analysis.get("severity") not in tuple(SEVERITY_WEIGHTS)
+                or analysis.get("roadmap_relevance") not in tuple(CONFIDENCE_WEIGHTS)):
+            continue
         grouped[item["product_area"]].append(item)
+
+    included = sum(len(items) for items in grouped.values())
+    if not included:
+        raise ValueError("No valid classifications. Check Ollama and rerun before charting.")
+    print(f"Excluded {len(data) - included} unscored records.")
 
     rows = []
 
@@ -62,12 +72,12 @@ def main():
         reach = normalized_reach(frequency)
 
         severity_scores = [
-            SEVERITY_WEIGHTS.get(item["analysis"].get("severity", "Low"), 1)
+            SEVERITY_WEIGHTS[item["analysis"]["severity"]]
             for item in items
         ]
 
         confidence_scores = [
-            CONFIDENCE_WEIGHTS.get(item["analysis"].get("roadmap_relevance", "Low"), 0.5)
+            CONFIDENCE_WEIGHTS[item["analysis"]["roadmap_relevance"]]
             for item in items
         ]
 

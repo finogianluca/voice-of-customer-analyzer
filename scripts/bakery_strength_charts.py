@@ -55,8 +55,8 @@ def load_reviews(input_json: Path) -> pd.DataFrame:
             continue
 
         analysis = review.get("analysis") or {}
-        if not isinstance(analysis, dict):
-            analysis = {}
+        if not isinstance(analysis, dict) or "error" in analysis:
+            continue
 
         category = analysis.get("category")
 

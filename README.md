@@ -61,7 +61,7 @@ A local Voice of Customer (VoC) Analyzer that:
 3. extracts product signals
 4. aggregates recurring themes
 5. prioritizes roadmap opportunities using RICE
-6. detects highly positive datasets and switches to a Strength Analysis mode
+6. supports a separate Strength Analysis command for predominantly positive datasets
 
 The entire workflow runs locally using Ollama.
 
@@ -134,7 +134,7 @@ Each product area is prioritized using a lightweight RICE model.
 RICE = (Reach × Impact × Confidence) ÷ Effort
 ```
 
-This creates a realistic prioritization framework inspired by real Product Management practices.
+These are proxies. Reach counts mentions in bands (1–2, 3–4, 5–6, 7+), not unique users. Severity represents impact and roadmap relevance stands in for confidence. Effort comes from `EFFORT_ESTIMATES` in `scripts/prioritize_roadmap.py` (Low 1, Medium 2, High 3, default Medium). Review those assumptions for your product. Failed or unrecognized scores are excluded before counting reach. Check errors in the labeled JSON and rerun classification before relying on the ranking.
 
 ---
 
@@ -142,7 +142,7 @@ This creates a realistic prioritization framework inspired by real Product Manag
 
 Not every Voice of Customer dataset produces meaningful prioritization opportunities.
 
-When feedback is overwhelmingly positive (>75%), the analyzer automatically switches from issue prioritization to a strengths-based framework.
+I use more than 75% positive feedback as a guide for choosing the separate strengths command below. You choose which analysis to run after classification.
 
 This helps identify:
 
@@ -169,12 +169,12 @@ Designed for stakeholder communication and product discussions.
 
 ## Repository Contents
 
-This repository includes two example datasets and outputs:
+The demo uses synthetic feedback. The bakery case study illustrates the alternative analysis.
 
 - `sample_outputs/` contains outputs generated from a synthetic dataset used to demonstrate the RICE prioritization workflow.
-- `outputs/` contains anonymized outputs generated from a real-world bakery dataset that motivated the introduction of the Strength Analysis framework.
+- The bakery charts illustrate the strengths workflow using aggregate counts.
 - `data/feedback_raw_testdata.csv` contains synthetic customer feedback used for testing and demonstration.
-- `data/feedback_raw.csv` contains an anonymized sample of real customer reviews used for the bakery case study.
+- The bakery example informed the strengths workflow. The raw reviews and generated files are excluded from new checkouts.
 
 ---
 
@@ -215,7 +215,7 @@ voice-of-customer-analyzer/
 ├── prompts/
 ├── scripts/
 ├── sample_outputs/
-├── outputs/
+├── outputs/  (created at runtime)
 │   ├── feedback_labeled.json
 │   ├── pm_insight_report.md
 │   ├── roadmap_prioritization.csv
@@ -261,9 +261,7 @@ This approach is closer to how many internal business workflows operate.
 
 ## Dataset
 
-This repository includes an anonymized sample dataset derived from publicly available customer reviews of my family bakery and used with permission of the business owner.
-
-Reviewer names, profile information, and timestamps have been removed.
+The bakery case study used public reviews with business-owner permission. Use synthetic data for reproduction. Previously committed review text can remain in Git history.
 
 ---
 
@@ -284,7 +282,7 @@ pip install -r requirements.txt
 
 - Python 3.11+
 - Ollama installed locally
-- Qwen 2.5 model
+- Qwen 2.5 3B model
 
 Install the model if necessary:
 
@@ -298,7 +296,9 @@ ollama pull qwen2.5:3b
 
 ### Step 1 – Prepare the input data
 
-Export your data as:
+Run from the repository root with Ollama running locally. For the synthetic demo, use `python scripts/analyze_feedback.py data/feedback_raw_testdata.csv` instead of Step 3, then follow Steps 4–6. With no argument, the command expects your own local file at the path below. The strengths example requires positive labels. Use an authorized sample containing praise if needed. Each run reuses `outputs/`. Keep it private because the JSON and report include source text. Only use charts after a successful scoring run.
+
+Use comma- or semicolon-separated UTF-8 (optional BOM). Legacy Latin-1 files use semicolons. Quote text containing the delimiter. Supply a header and at least one row with a product area and feedback text. Default file:
 
 ```text
 data/feedback_raw.csv
@@ -326,7 +326,7 @@ ollama list
 Confirm that:
 
 ```text
-qwen2.5:7b
+qwen2.5:3b
 ```
 
 exists.
@@ -342,7 +342,7 @@ ollama pull qwen2.5:3b
 ### Step 3 – Analyze the feedback
 
 ```bash
-python scripts/analyze_feedback.py
+python scripts/analyze_feedback.py data/feedback_raw_testdata.csv
 ```
 
 Creates:
@@ -400,7 +400,7 @@ outputs/charts/
 #### Standard VoC Analyzer
 
 ```bash
-python scripts/analyze_feedback.py
+python scripts/analyze_feedback.py data/feedback_raw_testdata.csv
 python scripts/aggregate_insights.py
 python scripts/prioritize_roadmap.py
 python scripts/generate_charts.py
@@ -409,7 +409,7 @@ python scripts/generate_charts.py
 #### Positive Strength Analysis
 
 ```bash
-python scripts/analyze_feedback.py
+python scripts/analyze_feedback.py data/feedback_raw_testdata.csv
 python scripts/bakery_strength_charts.py outputs/feedback_labeled.json
 ```
 
@@ -465,5 +465,13 @@ Ultimately, the value of AI in Product Management is not replacing judgment—it
 
 Product Manager passionate about AI, Product Management, and building practical tools that transform data into decisions.
 
-* LinkedIn: https://www.linkedin.com/in/gianluca-fino/
+* Portfolio: https://gianlucafino.com
 * GitHub: https://github.com/finogianluca
+
+## Offline regression check
+
+Run `python -m unittest discover -s tests` from the root to check that failed classifications cannot inflate reach.
+
+## License
+
+[MIT](LICENSE)

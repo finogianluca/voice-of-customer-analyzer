@@ -14,6 +14,8 @@ def load_data():
 
 def main():
     data = load_data()
+    failed = sum("error" in item["analysis"] for item in data)
+    data = [item for item in data if "error" not in item["analysis"]]
 
     categories = Counter()
     product_areas = Counter()
@@ -40,6 +42,7 @@ def main():
     report += "## Executive Summary\n\n"
     report += f"Analyzed {len(data)} customer feedback items using a local LLM pipeline.\n\n"
 
+    report += f"Excluded {failed} failed classifications.\n\n"
     report += "## Category Breakdown\n\n"
     for category, count in categories.most_common():
         report += f"- {category}: {count}\n"

@@ -1,6 +1,0 @@
-product_area,frequency,reach_score,avg_impact,avg_confidence,implementation_effort,effort_score,rice_score,priority_recommendation
-Store Experience,3,2,1.33,0.77,Medium,2,1.02,Low Priority
-Customer Service,2,1,1.5,0.9,Medium,2,0.68,Low Priority
-Product Quality ,51,4,0.33,0.78,Medium,2,0.52,Low Priority
-General ,2,1,0.0,0.8,Medium,2,0.0,Low Priority
-Local Products,2,1,0.0,0.8,Medium,2,0.0,Low Priority

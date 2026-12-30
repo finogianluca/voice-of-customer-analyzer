@@ -50,3 +50,7 @@ service-account.json
 # =========================
 .DS_Store
 Thumbs.db
+/outputs/
+/data/*.csv
+!/data/feedback_raw_testdata.csv
+/tests/__pycache__/
