@@ -63,10 +63,7 @@ A local Voice of Customer (VoC) Analyzer that:
 5. prioritizes roadmap opportunities using RICE
 6. supports a separate Strength Analysis command for predominantly positive datasets
 
-The entire workflow runs locally using Ollama.
-
-**No external APIs.
-No customer data leaves the machine.**
+The classifier posts feedback to Ollama on localhost. Use a local model and keep inputs, reports and charts outside shared or synced folders.
 
 ---
 
@@ -142,7 +139,7 @@ These are proxies. Reach counts mentions in bands (1–2, 3–4, 5–6, 7+), not
 
 Not every Voice of Customer dataset produces meaningful prioritization opportunities.
 
-I use more than 75% positive feedback as a guide for choosing the separate strengths command below. You choose which analysis to run after classification.
+Choose the command manually. I used the bakery reviews to explore what customers valued. The separate recommendation script flags a dataset when at least 75% of rows are positive. Below that threshold it warns and still writes the recommendations. It never launches RICE.
 
 This helps identify:
 
@@ -214,6 +211,7 @@ voice-of-customer-analyzer/
 ├── data/
 ├── prompts/
 ├── scripts/
+├── tests/
 ├── sample_outputs/
 ├── outputs/  (created at runtime)
 │   ├── feedback_labeled.json
@@ -296,9 +294,9 @@ ollama pull qwen2.5:3b
 
 ### Step 1 – Prepare the input data
 
-Run from the repository root with Ollama running locally. For the synthetic demo, use `python scripts/analyze_feedback.py data/feedback_raw_testdata.csv` instead of Step 3, then follow Steps 4–6. With no argument, the command expects your own local file at the path below. The strengths example requires positive labels. Use an authorized sample containing praise if needed. Each run reuses `outputs/`. Keep it private because the JSON and report include source text. Only use charts after a successful scoring run.
+Run the synthetic demo from the repository root with Ollama running locally. Steps 3–6 use the bundled synthetic CSV. To analyze your own file, pass its path instead. Each run reuses `outputs/`. Keep it private because the JSON and report include source text. Only use charts after a successful scoring run.
 
-Use comma- or semicolon-separated UTF-8 (optional BOM). Legacy Latin-1 files use semicolons. Quote text containing the delimiter. Supply a header and at least one row with a product area and feedback text. Default file:
+Use comma- or semicolon-separated UTF-8 (optional BOM). Legacy Latin-1 files use semicolons. Quote text containing the delimiter. Supply a header and at least one row with a product area and feedback text. The default path is reserved for your local input.
 
 ```text
 data/feedback_raw.csv
@@ -395,7 +393,7 @@ outputs/charts/
 
 ---
 
-### Step 7 – Run the entire workflow
+### Command sequences
 
 #### Standard VoC Analyzer
 
@@ -408,10 +406,21 @@ python scripts/generate_charts.py
 
 #### Positive Strength Analysis
 
+To chart a classified run with positive feedback, use the JSON from Step 3. This command writes distribution and strength charts and two CSV summaries under `outputs/`. It needs at least one positive label.
+
 ```bash
-python scripts/analyze_feedback.py data/feedback_raw_testdata.csv
 python scripts/bakery_strength_charts.py outputs/feedback_labeled.json
 ```
+
+For theme-level recommendations, supply a separate UTF-8 CSV with `theme,sentiment` headers. These labels are human inputs. Try this synthetic example from the repository root.
+
+```bash
+mkdir -p outputs
+printf 'theme,sentiment\nService,positive\nService,positive\nService,positive\nWait time,negative\n' > outputs/demo_reviews.csv
+python scripts/strength_recommendations.py outputs/demo_reviews.csv
+```
+
+Check `outputs/strength_summary.json` for a positive ratio of 0.75 and a true `strength_mode_triggered` flag. Open `outputs/strength_recommendations.csv` to review each theme. The threshold is inclusive. Change it with `--positive-trigger` if needed.
 
 ---
 
@@ -470,7 +479,7 @@ Product Manager passionate about AI, Product Management, and building practical 
 
 ## Offline regression check
 
-Run `python -m unittest discover -s tests` from the root to check that failed classifications cannot inflate reach.
+Run `python -m unittest discover -s tests` from the root to check failure handling and the strengths threshold.
 
 ## License
 

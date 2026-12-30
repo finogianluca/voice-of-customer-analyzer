@@ -187,9 +187,7 @@ def analyse_strengths(
     if total_reviews == 0:
         raise ValueError("The input CSV contains no rows.")
 
-    overall_positive_ratio = (
-        df["sentiment_normalised"].eq("positive").sum() / total_reviews
-    )
+    overall_positive_ratio = int(df["sentiment_normalised"].eq("positive").sum()) / total_reviews
 
     if overall_positive_ratio < positive_trigger:
         logging.warning(
