@@ -418,18 +418,20 @@ Ultimately, the value of AI in Product Management is not replacing judgment—it
 
 ---
 
+## Offline regression check
+
+Run `python -m unittest discover -s tests` from the root to check failure handling and the strengths threshold.
+
+---
+
 ## Author
 
 **Gianluca Fino**
 
 Product Manager passionate about AI, Product Management, and building practical tools that transform data into decisions.
 
-* Portfolio: https://gianlucafino.com
-* GitHub: https://github.com/finogianluca
-
-## Offline regression check
-
-Run `python -m unittest discover -s tests` from the root to check failure handling and the strengths threshold.
+- Portfolio: [https://gianlucafino.com](https://gianlucafino.com)
+- [GitHub repository](https://github.com/finogianluca/voice-of-customer-analyzer)
 
 ## License
 
