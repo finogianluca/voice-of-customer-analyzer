@@ -1,67 +1,17 @@
 # Local Voice of Customer (VoC) Analyzer
 
-Privacy-first Voice of Customer analyzer that uses local LLMs to transform unstructured customer feedback into evidence-based product recommendations and strengths-based insights.
+I built the first version to help me decide which customer problems to tackle first. Then I tried it on about 60 anonymized reviews from a bakery. Roughly 80% were positive, and a ranked list of complaints left out most of what customers had to say.
 
-## Overview
+So I added a second way to analyze feedback. Now I can also see what customers consistently value and what’s worth preserving. The analysis runs locally through Ollama, so I can keep the feedback on my machine.
 
-Product Managers constantly deal with messy customer feedback spread across surveys, app reviews, support tickets, and customer interviews.
+## How it works
 
-The challenge is not collecting feedback.
-
-The challenge is turning that feedback into **evidence-based product decisions**.
-
-This project explores a simple question:
-
-> **Can a Product Manager use a local LLM to turn messy feedback into evidence-based roadmap recommendations?**
-
-The result is a privacy-first Voice of Customer framework that combines local LLMs with product thinking to transform raw feedback into actionable insights.
-
----
-
-## Why This Project Matters
-
-Many organizations collect large amounts of customer feedback but struggle to turn it into evidence-based product decisions.
-
-This project explores how local LLMs can help Product Managers:
-
-* structure unorganized feedback
-* identify recurring patterns
-* prioritize opportunities systematically
-* preserve customer privacy by keeping data local
-
-The goal is not to replace product judgment, but to help Product Managers move from messy feedback to meaningful decisions faster and more consistently.
-
----
-
-## Problem
-
-Customer feedback is often:
-
-* unstructured
-* repetitive
-* emotionally biased
-* spread across multiple channels
-
-Without structure, Product Managers risk:
-
-* overreacting to isolated complaints
-* missing recurring patterns
-* prioritizing based on intuition instead of evidence
-
-This project aims to solve that problem.
-
----
-
-## Solution
-
-A local Voice of Customer (VoC) Analyzer that:
-
-1. ingests raw customer feedback
-2. classifies it using a local LLM
-3. extracts product signals
-4. aggregates recurring themes
-5. prioritizes roadmap opportunities using RICE
-6. supports a separate Strength Analysis command for predominantly positive datasets
+1. Import customer feedback from a CSV.
+2. Classify each entry locally with Ollama.
+3. Extract the product issues and strengths customers mention.
+4. Group recurring themes.
+5. Use RICE to prioritize potential improvements.
+6. For mostly positive feedback, run Strength Analysis separately to see what customers value.
 
 The classifier posts feedback to Ollama on localhost. Use a local model and keep inputs, reports and charts outside shared or synced folders.
 
